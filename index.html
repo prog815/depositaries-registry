@@ -355,7 +355,7 @@
 
   <noscript>
     <div class="noscript-msg">
-      Для работы поиска и отображения карточек необходим JavaScript.
+      Для работы поиска и отобращения карточек необходим JavaScript.
     </div>
   </noscript>
 
@@ -394,11 +394,11 @@
     <div class="links">
       <div>
         <div class="row-label">Источник данных (машиночитаемый снимок):</div>
-        <a href="https://www.cbr.ru/vfs/finmarkets/files/supervision/list_depositaries.xlsx" target="_blank" rel="noopener">Банк России — Лицензии на осуществление депозитарной деятельности (Excel)</a>
+        <a href="https://cbr.ru/vfs/finmarkets/files/supervision/list_depositaries.xlsx" target="_blank" rel="noopener">Банк России — Лицензии на осуществление депозитарной деятельности (Excel)</a>
       </div>
       <div>
         <div class="row-label">Первоисточники для сверки:</div>
-        <a href="https://www.cbr.ru/registries/rcb/" target="_blank" rel="noopener">Рынок ценных бумаг на сайте Банка России</a> ·
+        <a href="https://cbr.ru/registries/rcb/" target="_blank" rel="noopener">Рынок ценных бумаг на сайте Банка России</a> ·
         <a href="https://github.com/prog815/depositaries-registry#readme" target="_blank" rel="noopener" title="Исходный код и описание справочника (откроется текст README)">О справочнике</a>
       </div>
       <div>
@@ -795,7 +795,7 @@
         msg += '<br>Это реестр лицензий депозитариев. Возможно, у организации нет действующей депозитарной лицензии, или указан другой ОГРН.';
       } else if(p0.license){
         msg += '<br>Запрос «' + esc(p0.license) + '» похож на номер лицензии.';
-        msg += '<br>Возможно, номер указан неверно, лицензия аннулирована (сведения об аннулировании Банк России публикует отдельным реестром), или это лицензия другого вида деятельности.';
+        msg += '<br>Возможно, номер указан неверно или это лицензия другого вида деятельности. Отсутствие в этом снимке не означает, что лицензия аннулирована: сведения об аннулированных лицензиях Банк России публикует отдельным реестром.';
       }
     } else if(filterActive()){
       msg += '<br>Возможно, записи скрыты текущим фильтром.';
