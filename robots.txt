@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /data/
+
+Sitemap: https://prog815.github.io/depositaries-registry/sitemap.xml
+Host: https://prog815.github.io
